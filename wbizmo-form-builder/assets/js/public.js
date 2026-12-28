@@ -8,7 +8,8 @@
         feedback
             .removeClass("is-success is-error")
             .addClass("is-visible is-" + type)
-            .html('<span class="dashicons dashicons-info"></span><span>' + message + '</span>');
+            .empty()
+            .append('<span class="dashicons dashicons-info"></span>', $("<span>").text(message));
     }
 
     $(document).on("submit", ".wbizfobu-form", function (event) {
